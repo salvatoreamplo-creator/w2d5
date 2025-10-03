@@ -111,10 +111,7 @@ const numericArray = [
 ];
 let i = 0;
 while (i < numericArray.length) {
-  if (numericArray[i] <= 32) {
-    break;
-  }
-  console.log(numericArray[i]);
+  if (numericArray[i] !== 32) console.log(numericArray[i]);
   i++;
 }
 
